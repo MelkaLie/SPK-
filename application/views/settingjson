@@ -1,0 +1,30 @@
+{
+    "window.zoomLevel": -2,
+    "workbench.colorTheme": "One Dark Pro",
+    "editor.defaultFormatter": "HookyQR.beautify",
+    "php.suggest.basic": false,
+    "editor.minimap.enabled": false,
+    "editor.formatOnSave": true,
+    "editor.fontSize": 14,
+    "editor.fontFamily": "Fira Code",
+    "editor.fontLigatures": true,
+    "editor.formatOnPaste": true,
+    "beautify.language": {
+        "js": {
+          "type": ["javascript", "json"],
+          "filename": [".jshintrc", ".jsbeautifyrc"]
+          // "ext": ["js", "json"]
+          // ^^ to set extensions to be beautified using the javascript beautifier
+        },
+        "php": {
+            "type": ["php"],
+            "filename": [".php"]
+            // "ext": ["js", "json"]
+            // ^^ to set extensions to be beautified using the javascript beautifier
+          },
+        "css": ["css", "scss"],
+        "html": ["htm", "html", "blade.php", "php"]
+        // ^^ providing just an array sets the VS Code file type
+    }
+  
+}
